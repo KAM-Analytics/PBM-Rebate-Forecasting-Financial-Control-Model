@@ -18,10 +18,6 @@ The objective of this project is to simulate real-world rebate finance operation
 
 ---
 
-## Reviewer Snapshot
-
-
-
 ### What This Project Demonstrates
 
 - SQL-based accrual modeling from raw claim data  
