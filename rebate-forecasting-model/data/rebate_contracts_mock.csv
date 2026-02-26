@@ -1,0 +1,13 @@
+ndc,manufacturer,effective_start,effective_end,rebate_type,rebate_rate,tier1_min_qty,tier1_rate,tier2_min_qty,tier2_rate,admin_fee_pct,eligibility_notes
+00011-1111-01,GenericCo,2025-07-01,2026-12-31,PER_UNIT,1.25,,,,,0.03,Standard generic rebate
+00022-2222-02,GenericCo,2025-07-01,2026-12-31,PER_UNIT,0.9,,,,,0.03,Low-cost ACE inhibitor
+00033-3333-03,GenericCo,2025-07-01,2026-12-31,PER_UNIT,1.1,2.0,1.25,3.0,1.4,0.03,Volume tiered generic
+00044-4444-04,AcidPharma,2025-07-01,2026-12-31,PER_UNIT,1.5,,,,,0.04,Preferred PPI rebate
+00055-5555-05,MoodThera,2025-07-01,2026-12-31,PER_UNIT,2.25,2.0,2.5,3.0,2.75,0.04,Tiered SSRI rebate
+00066-6666-06,GLP1Bio,2025-07-01,2026-12-31,PERCENT_OF_INGREDIENT,0.15,,,,,0.05,High-cost GLP-1 rebate
+00077-7777-07,Immunexis,2025-07-01,2026-12-31,PERCENT_OF_INGREDIENT,0.22,,,,,0.06,Specialty biologic contract
+00088-8888-08,CardioLife,2025-07-01,2026-12-31,PERCENT_OF_INGREDIENT,0.18,,,,,0.05,Branded anticoagulant
+00099-9999-09,InsuMed,2025-07-01,2026-12-31,PERCENT_OF_INGREDIENT,0.2,,,,,0.05,Insulin value-based agreement
+00100-0001-10,RespiraCorp,2025-07-01,2026-12-31,PERCENT_OF_INGREDIENT,0.16,,,,,0.05,Respiratory brand contract
+00111-0101-11,Immunexis,2025-07-01,2026-12-31,PERCENT_OF_INGREDIENT,0.25,,,,,0.06,Ultra high-cost specialty
+00122-0202-12,SGLT2Health,2025-07-01,2026-12-31,PERCENT_OF_INGREDIENT,0.17,,,,,0.05,Diabetes performance rebate
